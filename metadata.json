@@ -1,0 +1,6 @@
+{
+  "name": "CineTogether",
+  "description": "Cinema streaming, synced Watch Party for long-distance viewing, offline downloads, multi-language dubbing and subtitles, and analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
